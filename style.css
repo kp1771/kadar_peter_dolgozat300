@@ -7,7 +7,11 @@
 
 }
 img{
-    max-width: 200px;
+    width: 80%;
+    padding: 5px;
+    border: solid rgb(112, 103, 103);
+    border-radius: 10px;
+
 }
 body{
     background-color:rgb(83, 78, 78);
@@ -36,10 +40,11 @@ header{
 }
 nav{
     grid-area: n;
+    background-color: rosybrown;
 }
 article{
     grid-area: ar;
-    margin: 10px;
+    
 }
 section{
     display: grid;
@@ -48,23 +53,55 @@ section{
     
 }
 .kartya1{
-    margin: 10px;
+    
 }
 nav li{
     text-decoration: none;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: solid black;
+    border-radius: 5px;
+    text-align: center;
+    color: beige;
 }
-a{
+nav a{
     text-decoration: none;
     list-style-type: none;
     list-style: none;
+    text-align: center;
+
+}
+nav li:hover{
+    background-color: brown;
 }
 li{
     list-style: none;
+    
 }
 
 footer{
     grid-area: f;
 }
-@media screen  {
-    
+@media screen and (max-width:600px) {
+    main{
+        display: grid;
+        grid-template-columns:1fr ;
+        grid-template-areas: 
+        "h"
+        "n"
+        "ar"
+        "f";
+    }
+  
+    }
+    nav{
+        display: grid;
+        grid-template-columns: 100px 100px;
+        grid-template-areas: 
+        "nav nav";
+
+    }
+    p{
+        font-size: calc(10px + 2vw);
+    }
 }
